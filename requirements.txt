@@ -1,0 +1,7 @@
+streamlit
+google-generativeai
+gspread
+pandas
+numpy
+google-auth-oauthlib
+pyngrok
